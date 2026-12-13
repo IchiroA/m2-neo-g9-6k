@@ -1,0 +1,10 @@
+.local/
+*.edid
+*.bin
+*.csv
+*.log
+*.ips
+__pycache__/
+.venv/
+.DS_Store
+.ruff_cache/
